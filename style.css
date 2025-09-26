@@ -1,0 +1,435 @@
+@font-face {
+    font-family: "Hotel";
+    src: url('Hotel\ Coral\ Essex.ttf');
+    } 
+
+*,::before,::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    font-family: 'Hotel';
+}
+/* CONTAINER POUR LE CHARGEMENT DU SITE */
+.container-chargement{
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo-chargement{
+    width: 10vw;
+    height: auto;
+}
+.cercle-chargement{
+    position: absolute;
+    width: 15vw;
+    height: 15vw;
+    border: solid transparent .25vw;
+    border-radius: 50%;
+    border-top-color: #e7a507;
+    animation: chargement 1s linear infinite;
+}
+@keyframes chargement {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+/* HEADER AVEC LA NAV BARRE */
+
+header{
+    width: 100%;
+    height: 7.5vh;
+    background-color: rgba(0,0,0, 0.8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 5;
+    top: 0;
+    overflow: visible;
+}
+.lien-top{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    cursor: pointer;
+    width: 30%;
+    overflow: visible;
+}
+.img-head{
+    height: 80%;
+    width: auto;
+}
+.bloc-lien-header{
+    /* height: 5vh;
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    overflow: visible;  */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    overflow: visible;
+    z-index: 99;
+}
+.header-hide{
+    opacity: 0;
+    visibility: hidden;
+}
+.header-lien{
+    position: relative;
+    font-size: 2.5rem;
+    letter-spacing: 1vw;
+    color: #e7a507;
+    list-style: none;
+    text-decoration: none;
+    width: auto;
+    overflow: visible;
+}
+.header-lien:not(:last-child){
+    margin-bottom: .5rem;
+}
+.header-lien:hover{
+    color: #e7a507;
+}
+.hamburger-menu{
+    height: 100%;
+    width: 7.5vh;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+}
+.barre{
+    width: 80%;
+    height: 8%;
+    background-color: #e7a507;
+    position: relative;
+    border-radius: 10vw;
+}
+.pistolet{
+    position: absolute;
+    width: 5vh;
+    left: -75%;
+    top: 50%;
+    visibility: hidden;
+    z-index: 101;
+}
+.header-lien:hover .pistolet{
+    visibility: visible;
+}
+
+.bye{
+    display: none;
+}
+/* IMAGE FOND */
+.explo{
+    position: relative;
+    min-width: 1000px;
+    height: auto;
+    width: 100vw;
+}
+.logo{
+    width: 100vw;
+    height: auto;
+}
+
+/* PARTIE ABOUT */
+.about{
+    width: 100vw;
+    height: auto;
+    max-height: 100vh; 
+    background-color: black;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.abouttxt{
+    margin: 10vh;
+    padding: 3%;
+    padding-top: 1rem;
+    min-width: 70vw;
+    max-width: 80vw;
+    max-height: 70vh;
+    height: auto;
+    background-color: #e7a507;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: visible;
+}
+.abouth1{
+    transform: translateY(-45%);
+    text-align: center;
+    position: absolute;
+    top: 0;
+    color: black;
+    letter-spacing: 0.1vw;
+    font-size: 2rem;
+    z-index: 1;
+}
+.abouth1::before{
+    content: 'ABOUT HISTORY';
+    top: 0;
+    left: 0;
+    text-align: center;
+    background-color: black;
+    position: absolute;
+    width: 100%;
+    height: 45%;
+    color: #e7a507;
+    letter-spacing: 0.1vw;
+    font-size: 2rem;
+    z-index: 1;
+    overflow: hidden;
+}
+.txtbloctxt{
+    text-align: justify;
+    font-family: 'Monserat';
+    width: 90%;
+    color: black;
+    font-size: .8rem;
+    letter-spacing: 0.1vw;
+    font-weight: bold;
+}
+
+/* PARTIE DES DEUX TOMES */
+
+.bloc2{
+    position: relative;
+    background-color: #e7a507;
+    width: 100vw;
+    height: auto;
+}
+
+.container-tome{
+    overflow: hidden;
+    margin: auto;
+    width: 80vw;
+    height: auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border: black solid 1vw;
+    border-radius: 5vw 5vw 0 0;
+    background-color: black;
+}
+.livre-bag{
+    width: 80%;
+    height: auto;
+    margin-top: 7.5vh;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+
+}
+.livre-bag::before{
+    content: 'Bientot disponible';
+    font-size: 2.5vw;
+    font-family: 'Monserat';
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 10;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, .8);
+    transition: .5s ease;
+    opacity: 0;
+    overflow: hidden;
+}
+.livre-bag:hover::before{
+    transition: .5s ease;
+    opacity: 1;
+}
+
+.livres{
+    width: 100%;
+}
+
+
+/* PARTIE IMAGE MECHANT */
+.bloc3{
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+
+.container3{
+    position: relative;
+    width: 100%;
+    padding: 2vw;
+}
+
+.img-bloc3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.text-bloc3{
+    background-color: #e7a507;
+    width: 100%;
+    text-align: center;
+    letter-spacing: 0.1vw;
+    font-size: 3vw;
+}
+
+.img{
+    width: 100%;
+    height: auto;
+}
+
+
+
+
+/* FOOTER */
+
+
+
+.footer{
+    height: auto;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, .8);
+}
+
+.footer-nom{
+    /* color: rgba(255, 255, 255, .9); */
+    color: black;
+    font-family: 'Monserat';
+    text-align: center;
+    font-size: 2vw;
+    padding: 2vw;
+}
+
+
+
+/* FORMULAIRE DE CONTACT */
+
+.container{
+    min-width: 80vw;
+}
+
+#contact{
+    width: 100%;
+    background-color: #e7a507;
+    padding: 5%;
+    color: #e7a507;
+}
+
+form{
+    background-color: black;
+    padding: 2vw;
+}
+
+.row > div{
+    margin:1vw 0;
+}
+
+.form-label{
+    margin-bottom: 0;
+}
+.form-message{
+    width: 100%;
+    padding: 0.375vw 0.75vw;
+    font-size: 1rem;
+    border-radius: 0.33vw;
+    min-height: 1vh;
+    font-family: 'Monserat';
+}
+label{
+    font-size: 1.25rem;
+    letter-spacing: 0.2vw;
+}
+.form-intput{
+    font-family: 'Monserat';
+    width: 100%;
+    display: block;
+    padding: 0.375vw 0.75vw;
+    font-size: 1rem;
+    border-radius: 0.33vw;
+    min-height: 1vh;
+}
+
+@media screen and (min-width : 768px) {
+    .abouttxt{
+        padding-top: 2.5vw;
+    }
+    .abouth1,.abouth1::before{
+        font-size: 5vw;
+    }
+    .txtbloctxt{
+        font-size: 1.5vw;
+    }
+}
+
+@media screen and (min-width : 1000px) {
+    header{
+        height: 5vh;
+    }
+    .hamburger-menu{
+        display: none;
+    }
+    .bloc-lien-header{
+        flex-direction: row;
+        opacity: 1;
+        background-color: transparent;
+        position: relative;
+        justify-content: space-evenly;
+        width: 75%;
+        height: 100%;
+        align-items: center;
+    }
+    .header-lien{
+        letter-spacing: .1vw;
+        font-size: 3vh;
+        visibility: visible;
+    }.header-lien:not(:last-child){
+        margin-bottom: 0;
+    }
+    .header-lien-home{
+        display: none;
+    }
+
+
+    .container-tome{
+        flex-direction: row;
+    }
+    .livre-bag{
+        margin-top: 5vh;
+        width: 40%;
+    }
+}
